@@ -5,7 +5,7 @@ Read this before editing `youandinotai/trolly-agent`. The same rules are in `CLA
 ## Identity
 
 - This repo is the only GitHub repo for this node. Push only as `youandinotai`.
-- Never fetch, clone, or push a Trollz1004 repo from this lane.
+- Never fetch, clone, or push a repo owned by the mission account from this lane.
 - Healthcare is not a router option. Do not add it to agency cards or specialist lists.
 - Legal adults only. No minors. No blood, gore, or extreme violence. Those terms stay in the negative prompt and in the After Dark hard gate.
 

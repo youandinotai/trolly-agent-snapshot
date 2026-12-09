@@ -2,7 +2,7 @@
 
 Follow `AGENTS.md`. This file exists so Claude loads the same rules.
 
-- Repo: `youandinotai/trolly-agent` only. Never Trollz1004.
+- Repo: `youandinotai/trolly-agent` only. Never the mission account.
 - No healthcare specialist. No minors. No gore. Blood and gore stay in the negative.
 - The floating avatar is the Hermes hatch pet on the right. A click runs Clean. No corner chip.
 - Stage holds every send in the Director panel until Run. Stop makes no model call.
